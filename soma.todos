@@ -1,0 +1,9 @@
+import os
+
+print ('                  soma todos\n                        ')
+valores = [10,20,30,40,50]
+contador = 0
+for valor in valores:
+    contador += valor
+
+print(f' a soma de todos os valores é:  { contador } ')

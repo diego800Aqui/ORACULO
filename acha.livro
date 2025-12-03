@@ -1,0 +1,10 @@
+import os
+print('                  Acha livro                         ')
+livros = [{'nome':'1984','estoque':5},
+       {'nome':'don casmurro','estoque':0},
+       {'nome':'o pequeno principe','estoque':3},
+       {'nome':'o hobbit','estoque':0},
+       {'nome':'orgulho e preconceito','estoque':2}]
+for livro in livros:
+    if livro ['estoque'] != 0:
+        print (f'livro disponível:{livro['nome']}')

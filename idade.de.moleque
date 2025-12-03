@@ -1,0 +1,13 @@
+
+
+import os
+
+print ('                   idade de moleque                                       ')
+
+def idade_de_moleque(ano_nascimento, ano_atual):
+    return ano_atual - ano_nascimento
+
+vini = int(input('digite o ano de nascimento:\n '))
+pietro = int(input('digite o ano atual:\n '))
+idade = idade_de_moleque (pietro, vini)
+print(f'a idade é { idade } ')

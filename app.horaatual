@@ -1,0 +1,9 @@
+def saudação(horal_atual):
+    return saudação
+saudação = int(input('diga a hora atual: '))
+if saudação < 12:
+    print('bom dia')
+elif 18 > saudação >= 12:
+    print('boa tarde')
+elif saudação >= 18:
+    print('boa noite')

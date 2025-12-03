@@ -1,0 +1,7 @@
+import os
+
+print('               olha nomes                          ')
+
+nomes = ['fabio', 'roberto', 'antonio', 'diogo']
+for nome in nomes:
+    print(nome)

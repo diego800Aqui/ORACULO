@@ -1,0 +1,8 @@
+import os
+
+print('                repete nome                     \n')
+
+contador = 0
+while contador < 5:
+    print('Bem vindo ao buscante')
+    contador += 1

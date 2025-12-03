@@ -1,0 +1,14 @@
+import os
+
+print (' Calculo de emprestimo ')
+
+ren = float(input('insira o valor da sua renda\n:  '))
+pcl = float(input('insira o valor das parcelas\n: '))
+if (ren > 2000.00 and pcl < (0.3 * ren)):
+    print(' empréstimo aprovado')
+elif (ren < 2000.00 and pcl < (0.3 * ren)):
+    print(' empréstimo negado, renda menor que 2000.00')
+elif (ren > 2000.00 and pcl > (0.3 * ren)):
+    print('empréstimo negado, parcela acima de 30% da renda')
+else:
+    print(' empréstimo negado, renda menor e parcela acima')

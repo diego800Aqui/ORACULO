@@ -1,0 +1,10 @@
+import os
+
+print('               controle de temperatura\n                 ')
+temp_atual = float(input('digite a temperatura atual: '))
+if (0<=temp_atual<=25):
+    print(' temperatura correta')
+elif (temp_atual<0):
+    print('aumente temperatura')
+else: 
+    print('baixe temperatura')

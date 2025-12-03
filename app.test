@@ -1,0 +1,22 @@
+import os
+
+print('            Registro de vendas\n                 ')
+
+qt_maca = int(input('digite a quantidade de maçãs vendidas: '))
+
+qt_banana = int(input('\ndigite a quantidade de bananas vendidas: '))
+
+if qt_maca > qt_banana:
+    print('\nas maçãs tiveram mais vendas')
+elif qt_banana > qt_maca:
+    print('\nas bananas tiveram mais vendas')
+else: 
+    qt_banana == qt_maca
+    print ('\nas vendas foram iguais')
+
+    
+    
+
+
+
+

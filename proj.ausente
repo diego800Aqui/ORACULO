@@ -1,0 +1,9 @@
+import os
+
+print('                     percorre nomes                        ' )
+projetos = ['website' , 'jogo' , 'analise de dados' , None , 'aplicativo móvel']
+for projeto in projetos:
+    if projeto is None:
+        print ('projeto ausente')
+    else:
+        print(f'{projeto}')

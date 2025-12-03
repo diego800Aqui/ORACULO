@@ -1,0 +1,12 @@
+import os
+
+print ('            dias para atividade\n                ')
+
+at1 = int(input('digite o número de dias da atividade A: '))
+at2 = int(input('digite o número de dias da atividade B: '))
+at3 = int(input('digite o número de dias da atividade C: '))
+if (at1>=0 and at2>=0 and at3>=0):
+    tempo_total = at1 + at2 + at3
+    print (f'o tempo total do projeto é de {tempo_total} dias.')
+else:
+    print('não pode haver dias negativos')
